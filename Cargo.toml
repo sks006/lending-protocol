@@ -1,0 +1,15 @@
+
+[package]
+name = "rust"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+anchor-lang = { version = "1.0.0", features = ["init-if-needed"] }
+anchor-spl = "1.0.0"
+
+pyth-solana-receiver-sdk = "1.1.0"
+
+
+borsh = "1.5.1"

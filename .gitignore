@@ -1,0 +1,17 @@
+# Rust related
+/target
+Cargo.lock
+
+# Solana / Anchor related
+.anchor/
+deploy/
+dist/
+node_modules/
+.DS_Store
+
+# Hidden files
+.env
+.DS_Store
+*.so
+*.bak
+*.swp
